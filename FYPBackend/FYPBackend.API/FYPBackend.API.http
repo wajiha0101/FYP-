@@ -1,0 +1,6 @@
+@FYPBackend.API_HostAddress = http://localhost:5000
+
+GET {{FYPBackend.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
